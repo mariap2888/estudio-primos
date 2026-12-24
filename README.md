@@ -20,10 +20,10 @@ Requisitos y Ejecución
 
 • Java Development Kit (JDK) 11 o superior.
 Para compilar y ejecutar el motor principal desde la terminal:
-bash
-javac EstudioPrimosInteractivo.java
+```bash
+javac -d . EstudioPrimosInteractivo.java
 java primos.EstudioPrimosInteractivo
-Usa el código con precaución.
+```
 Al iniciar, selecciona el Modo 2 para reproducir automáticamente los 32 experimentos base del estudio (p₀ ∈ {2, 3, 5, 7, 11, 101, 1009, 10007} bajo las estrategias 1, 2, 4 y 5).
 
 Reproducibilidad
