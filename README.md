@@ -19,10 +19,11 @@ Organización de Archivos
 Compilación y Ejecución
 
 Requiere JDK 11 o superior:
-bash
+```bash
 javac -d . EstudioPrimosInteractivo.java
 java primos.EstudioPrimosInteractivo
-Usa el código con precaución.
+```
+
 Al iniciar, selecciona el Modo 2 para ejecutar automáticamente las pruebas por lotes sobre el conjunto base de semillas y estrategias.
 
 Reproducibilidad y Licencia
