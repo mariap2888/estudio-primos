@@ -1,35 +1,30 @@
-Estudio Computacional de Caminatas Dinámicas sobre Primos Consecutivos
+Caminatas Recursivas sobre Números Primos
 
-Repositorio oficial del estudio de matemáticas experimentales y teoría computacional de números: "Análisis Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos, Localización Bidireccional y Heurísticas de Desempate en Aritmética de Precisión Arbitraria".
+Repositorio oficial del trabajo de matemáticas experimentales sobre secuencias iterativas generadas mediante sumas de primos consecutivos, búsqueda bidireccional simétrica y reglas de desempate en aritmética de precisión arbitraria (java.math.BigInteger).
 
-Descripción del Modelo
+Fundamento del Algoritmo
 
-Dado un número primo inicial p₀ ≥ 2, en cada iteración k el algoritmo ejecuta los siguientes pasos utilizando aritmética de precisión arbitraria (java.math.BigInteger):
-1. Suma de primos consecutivos: Calcula n_k = p_k + q_k, donde q_k es el número primo inmediatamente superior a p_k.
-2. Localización bidireccional simétrica: Busca el primo más cercano por defecto (p_k^-) y por exceso (p_k^+) alrededor de n_k, reduciendo en un 50 % el radio esperado de exploración respecto a una búsqueda unidireccional tradicional.
-3. Resolución de empates y balance acumulado: Selecciona p_{k+1} minimizando la distancia absoluta |p_{k+1} - n_k|. Cuando ambos vecinos son equidistantes, aplica una de las cinco heurísticas evaluadas (Menor, Mayor, Interactivo, Azar con semilla fija 42L y Equilibrio homeostático).
+Partiendo de un primo inicial p₀ ≥ 2, cada iteración k ejecuta tres operaciones:
+1. Suma consecutiva: Obtiene el primo siguiente q_k y calcula el entero n_k = p_k + q_k.
+2. Búsqueda bidireccional: Localiza los primos adyacentes inferior y superior alrededor de n_k, recortando a la mitad el radio medio de exploración frente a una búsqueda en un solo sentido.
+3. Desempate y balance: Elige el primo más cercano para definir p_{k+1}. Si ambos vecinos equidistan de n_k, resuelve el empate aplicando una de las cinco estrategias implementadas (Menor, Mayor, Interactivo, Azar con semilla 42L y Equilibrio).
 
-Estructura del Repositorio
+Organización de Archivos
 
-• EstudioPrimosInteractivo.java: Motor principal de simulación optimizado. Permite ejecutar pruebas individuales personalizadas (Modo 1) o lanzar la batería científica completa por lotes exportando resultados normalizados a CSV (Modo 2).
-• resultados_csv/: Conjunto de datos experimentales generados por el motor de simulación (resumen_cientifico.csv y trayectorias paso a paso por semilla y estrategia).
-• GraficaC.java: Visualizador gráfico en Java Swing empleado para la inspección visual rápida de las trayectorias acumuladas.
-• Prototipos exploratorios (a.java, b.java, c.java, d.java, p1.java, LimpiadorDeDatos.java): Versiones iniciales desarrolladas durante la fase de diseño del algoritmo y limpieza preliminar de datos.
+• EstudioPrimosInteractivo.java: Programa principal que ejecuta tanto simulaciones personalizadas (Modo 1) como baterías experimentales automáticas con exportación directa a CSV (Modo 2).
+• resultados/: Carpeta destinada a los conjuntos de datos finales y resúmenes estadísticos generados por las simulaciones.
+• versiones_anteriores/: Primeros prototipos desarrollados durante la fase inicial de exploración del modelo.
+• febrero2026-otros/: Herramientas auxiliares de visualización gráfica en Swing y registros preliminares.
 
-Requisitos y Ejecución
+Compilación y Ejecución
 
-• Java Development Kit (JDK) 11 o superior.
-Para compilar y ejecutar el motor principal desde la terminal:
-```bash
+Requiere JDK 11 o superior:
+bash
 javac -d . EstudioPrimosInteractivo.java
 java primos.EstudioPrimosInteractivo
-```
-Al iniciar, selecciona el Modo 2 para reproducir automáticamente los 32 experimentos base del estudio (p₀ ∈ {2, 3, 5, 7, 11, 101, 1009, 10007} bajo las estrategias 1, 2, 4 y 5).
+Usa el código con precaución.
+Al iniciar, selecciona el Modo 2 para ejecutar automáticamente las pruebas por lotes sobre el conjunto base de semillas y estrategias.
 
-Reproducibilidad
+Reproducibilidad y Licencia
 
-Todas las ejecuciones estocásticas (Estrategia 4 - Azar) emplean la semilla fija RANDOM_SEED = 42L para garantizar la reproducibilidad exacta de las tablas y figuras presentadas en el artículo.
-
-Licencia
-
-Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo LICENSE para más detalles.
+Las pruebas estocásticas utilizan la semilla fija 42L para permitir la verificación exacta de las métricas. El código se distribuye bajo licencia MIT (ver archivo LICENSE).
