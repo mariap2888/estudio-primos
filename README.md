@@ -34,5 +34,5 @@ java primos.EstudioPrimosCompleto
 
 ## Licencia
 
-Distribuido bajo licencia MIT (`LICENSE`) [source: 0.1.10].
+Distribuido bajo licencia MIT (`LICENSE`).
 
