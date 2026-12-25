@@ -12,14 +12,14 @@ Partiendo de un primo inicial `p0 >= 2`, el programa repite tres pasos:
 
 ## Archivos del Proyecto
 
-* `EstudioPrimosInteractivo.java`: Ejecuta pruebas individuales o por lotes guardando métricas en CSV [source: 0.1.11].
-* `EstudioPrimosCompleto.java`: Incluye además las columnas `pk`, `n` y `cl` en cada paso [source: 0.1.11].
-* `resultados/`: Carpeta con los datos estadísticos finales [source: 0.1.11].
-* `versiones_anteriores/` y `febrero2026-otros/`: Código inicial y gráficos auxiliares [source: 0.1.11].
+* `EstudioPrimosInteractivo.java`: Ejecuta pruebas individuales o por lotes guardando métricas en CSV.
+* `EstudioPrimosCompleto.java`: Incluye además las columnas `pk`, `n` y `cl` en cada paso.
+* `resultados/`: Carpeta con los datos estadísticos finales.
+* `versiones_anteriores/` y `febrero2026-otros/`: Código inicial y gráficos auxiliares.
 
 ## Ejecución
 
-Necesita Java 11 o superior [source: 0.1.11]:
+Necesita Java 11 o superior:
 
 ```bash
 javac -d . EstudioPrimosInteractivo.java
