@@ -29,7 +29,8 @@ javac -d . EstudioPrimosCompleto.java
 java primos.EstudioPrimosCompleto
 ```
 
-*(Los archivos generados se guardan en `resultados_csv/`)* [source: 0.1.11].
+
+*(Los archivos generados se guardan en `resultados_csv/`)*.
 
 ## Licencia
 
