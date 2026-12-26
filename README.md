@@ -1,8 +1,5 @@
 # Estudio Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos
 
-[![DOI](10.5281/zenodo.25640537.svg)](https://doi.org)
-[![License: MIT](https://shields.io)](LICENSE)
-
 Software experimental en Java para simular y analizar secuencias recursivas generadas a partir de sumas de primos consecutivos, exploración bidireccional y heurísticas de desempate en aritmética de precisión arbitraria.
 
 * **Autora:** María Álvarez Pola (2026)
