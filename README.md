@@ -49,7 +49,7 @@ java primos.EstudioPrimosCompleto
 java primos.EstudioPrimosInteractivo
 ```
 
-Al ejecutarse, cada programa permite elegir entre el **Modo Interactivo** (semilla, pasos y estrategia personalizados) o el **Modo Experimento Científico** (ejecución automática sobre las semillas $\{2, 3, 5, 7, 11, 101, 1009, 10007\}$). Los resultados se guardan automáticamente en la carpeta `resultados_csv/`.
+Al ejecutarse, cada programa permite elegir entre el **Modo Interactivo** (semilla, pasos y estrategia personalizados) o el **Modo Experimento Científico** (ejecución automática sobre las semillas $\lbrace 2, 3, 5, 7, 11, 101, 1009, 10007 \rbrace$). Los resultados se guardan automáticamente en la carpeta `resultados_csv/`.
 
 ---
 
