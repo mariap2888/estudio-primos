@@ -3,7 +3,7 @@
 Software experimental en Java para simular y analizar secuencias recursivas generadas a partir de sumas de primos consecutivos, exploración bidireccional y heurísticas de desempate en aritmética de precisión arbitraria.
 
 * **Autora:** María Álvarez Pola (2026)
-* **Publicación:** [Leer artículo completo en Zenodo]([https://doi.org](https://zenodo.org/records/25640538))
+* **Publicación:** [Leer artículo completo en Zenodo](https://zenodo.org/records/25640538)
 
 ---
 
