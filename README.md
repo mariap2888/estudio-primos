@@ -1,38 +1,61 @@
-# Estudio sobre Caminatas con Números Primos
+# Estudio Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos
 
-Software en Java para analizar trayectorias numéricas basadas en sumas de primos consecutivos, escrito por María Álvarez Pola (2026) como complemento de su trabajo sobre caminatas dinámicas.
+[![DOI](https://zenodo.org)](https://doi.org)
+[![License: MIT](https://shields.io)](LICENSE)
 
-## Funcionamiento del Modelo
+Software experimental en Java para simular y analizar secuencias recursivas generadas a partir de sumas de primos consecutivos, exploración bidireccional y heurísticas de desempate en aritmética de precisión arbitraria.
 
-Partiendo de un primo inicial `p0 >= 2`, el programa repite tres pasos:
+* **Autora:** María Álvarez Pola (2026)
+* **Publicación:** [Leer artículo completo en Zenodo](https://doi.org)
 
-1. **Suma:** Halla el primo siguiente `q_k` y obtiene `n_k = p_k + q_k`.
-2. **Búsqueda:** Localiza los primos vecinos más cercanos por debajo y por encima de `n_k`.
-3. **Selección:** Toma el primo a menor distancia y, en caso de empate, aplica una de cinco reglas (menor, mayor, manual, azar con semilla `42L` o equilibrio).
+---
 
-## Archivos del Proyecto
+## Modelo Matemático
 
-* `EstudioPrimosInteractivo.java`: Ejecuta pruebas individuales o por lotes guardando métricas en CSV.
-* `EstudioPrimosCompleto.java`: Incluye además las columnas `pk`, `n` y `cl` en cada paso.
-* `resultados/`: Carpeta con los datos estadísticos finales.
-* `versiones_anteriores/` y `febrero2026-otros/`: Código inicial y gráficos auxiliares.
+Dado un primo inicial $p_0 \ge 2$, el algoritmo itera en cada paso $k$:
 
-## Ejecución
+1. **Suma intermedia:** Calcula $n_k = p_k + q_k$, siendo $q_k$ el primo inmediatamente superior a $p_k$.
+2. **Búsqueda bidireccional:** Localiza los primos vecinos más cercanos por defecto ($p_k^-$) y por exceso ($p_k^+$) alrededor de $n_k$.
+3. **Selección y desempate:** Elige el primo a menor distancia absoluta. Si ambos son equidistantes, aplica una de cinco reglas:
+   * `1` — **Menor** ($p_k^-$)
+   * `2` — **Mayor** ($p_k^+$)
+   * `3` — **Manual** (selección interactiva por consola)
+   * `4` — **Azar** (reproducible con semilla `42L`)
+   * `5` — **Equilibrio homeostático** (compensa el signo del balance acumulado $B_k$)
 
-Necesita Java 11 o superior:
+---
+
+## Estructura del Repositorio
+
+* `EstudioPrimosCompleto.java`: Ejecuta simulaciones individuales o por lotes exportando todas las variables de cada iteración (`Paso;pk;n;cl;Bits_n;Movimiento;Acumulado_Real;Movimiento_Norm;Es_Empate`).
+* `EstudioPrimosInteractivo.java`: Versión centrada en métricas de desplazamiento y balance (`Paso;Bits_n;Movimiento;Acumulado_Real;Movimiento_Norm;Es_Empate`).
+* `otros/`: Código preliminar, pruebas anteriores y scripts auxiliares.
+* `LICENSE`: Licencia MIT del proyecto.
+
+---
+
+## Compilación y Ejecución
+
+Requiere **Java 11 o superior**. Desde la raíz del repositorio:
 
 ```bash
-javac -d . EstudioPrimosInteractivo.java
-java primos.EstudioPrimosInteractivo
+# Compilar ambas clases manteniendo el paquete 'primos'
+javac -d . EstudioPrimosCompleto.java EstudioPrimosInteractivo.java
 
-javac -d . EstudioPrimosCompleto.java
+# Ejecutar la versión completa
 java primos.EstudioPrimosCompleto
+
+# O ejecutar la versión interactiva estándar
+java primos.EstudioPrimosInteractivo
 ```
 
+Al ejecutarse, cada programa permite elegir entre el **Modo Interactivo** (semilla, pasos y estrategia personalizados) o el **Modo Experimento Científico** (ejecución automática sobre las semillas $\{2, 3, 5, 7, 11, 101, 1009, 10007\}$). Los resultados se guardan automáticamente en la carpeta `resultados_csv/`.
 
-*(Los archivos generados se guardan en `resultados_csv/`)*.
+---
 
-## Licencia
+## Cómo Citar
 
-Distribuido bajo licencia MIT (`LICENSE`).
+Si utilizas este código o los datos generados en tu investigación, por favor cita el trabajo original:
+
+> Álvarez Pola, M. (2026). *Análisis Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos, Localización Bidireccional y Heurísticas de Desempate en Aritmética de Precisión Arbitraria*. Zenodo. https://doi.org
 
