@@ -40,10 +40,10 @@ Requiere **Java 11 o superior**. Desde la raíz del repositorio:
 javac -d bin src/primos/EstudioPrimosCompleto.java src/primos/EstudioPrimosInteractivo.java
 
 # Ejecutar la versión completa
-java -cp bin primos.EstudioPrimosCompleto
+java -cp bin src/primos/primos.EstudioPrimosCompleto
 
 # O ejecutar la versión interactiva estándar
-java -cp bin primos.EstudioPrimosInteractivo
+java -cp bin src/primos/primos.EstudioPrimosInteractivo
 ```
 
 
