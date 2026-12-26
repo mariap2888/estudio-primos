@@ -37,7 +37,7 @@ Requiere **Java 11 o superior**. Desde la raíz del repositorio:
 
 ```bash
 # Compilar ambas clases manteniendo el paquete 'primos'
-javac -d bin src/primos/EstudioPrimosCompleto.java src/primos/EstudioPrimosInteractivo.java
+javac -d bin EstudioPrimosCompleto.java EstudioPrimosInteractivo.java
 
 # Ejecutar la versión completa
 java -cp bin src/primos/primos.EstudioPrimosCompleto
