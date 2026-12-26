@@ -3,7 +3,7 @@
 Software experimental en Java para simular y analizar secuencias recursivas generadas a partir de sumas de primos consecutivos, exploración bidireccional y heurísticas de desempate en aritmética de precisión arbitraria.
 
 * **Autora:** María Álvarez Pola (2026)
-* **Publicación:** [Leer artículo completo en Zenodo](https://zenodo.org/records/25640538)
+* **Publicación:** [Leer artículo completo en Zenodo](https://zenodo.org/records/25640537)
 
 ---
 
@@ -55,5 +55,5 @@ Al ejecutarse, cada programa permite elegir entre el **Modo Interactivo** (semil
 
 Si utilizas este código o los datos generados en tu investigación, por favor cita el trabajo original:
 
-> Álvarez Pola, M. (2026). *Análisis Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos, Localización Bidireccional y Heurísticas de Desempate en Aritmética de Precisión Arbitraria*. Zenodo. https://zenodo.org/records/25640538
+> Álvarez Pola, M. (2026). *Análisis Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos, Localización Bidireccional y Heurísticas de Desempate en Aritmética de Precisión Arbitraria*. Zenodo. https://zenodo.org/records/25640537
 
