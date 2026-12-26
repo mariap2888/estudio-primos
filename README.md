@@ -1,6 +1,6 @@
 # Estudio Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](10.5281/zenodo.25640537.svg)](https://doi.org)
 [![License: MIT](https://shields.io)](LICENSE)
 
 Software experimental en Java para simular y analizar secuencias recursivas generadas a partir de sumas de primos consecutivos, exploración bidireccional y heurísticas de desempate en aritmética de precisión arbitraria.
@@ -48,6 +48,7 @@ java primos.EstudioPrimosCompleto
 # O ejecutar la versión interactiva estándar
 java primos.EstudioPrimosInteractivo
 ```
+
 
 Al ejecutarse, cada programa permite elegir entre el **Modo Interactivo** (semilla, pasos y estrategia personalizados) o el **Modo Experimento Científico** (ejecución automática sobre las semillas $\lbrace 2, 3, 5, 7, 11, 101, 1009, 10007 \rbrace$). Los resultados se guardan automáticamente en la carpeta `resultados_csv/`.
 
