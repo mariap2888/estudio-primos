@@ -55,5 +55,5 @@ Al ejecutarse, cada programa permite elegir entre el **Modo Interactivo** (semil
 
 Si utilizas este código o los datos generados en tu investigación, por favor cita el trabajo original:
 
-> Álvarez Pola, M. (2026). *Análisis Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos, Localización Bidireccional y Heurísticas de Desempate en Aritmética de Precisión Arbitraria*. Zenodo. https://doi.org
+> Álvarez Pola, M. (2026). *Análisis Empírico de Caminatas Dinámicas sobre Sumas de Primos Consecutivos, Localización Bidireccional y Heurísticas de Desempate en Aritmética de Precisión Arbitraria*. Zenodo. https://zenodo.org/records/25640538
 
